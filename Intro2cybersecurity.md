@@ -1,4 +1,4 @@
-# Things I learnt in CyberSecurity
+# Definations
 
 Start with cybersecurity [defination](https://www.cisco.com/c/en_au/products/security/what-is-cybersecurity.html):
 Cybersecurity is the practice of protecting systems, networks, and programs from digital attacks.
