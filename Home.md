@@ -11,3 +11,10 @@ Observation: will offensive really give away all the techniques and tactics they
 IT Security solutions --- > solutions emerges from problem. Problem: how are we protecting computer systems, networks and programs from attacks? 
 
 Important: Know the pillars of information/computer/cyber security to protect system/network/software from attacks. i.e [CIA](https://www.nccoe.nist.gov/publication/1800-25/VolA/index.html)
+
+Security: achieving some goal when an adversary present
+
+Parts:
+1. Policy - goal you wanna achieve. Cia
+2. Threat modeling - set of assumptions about adversary 
+3. Mechanism - software/hardware/system  
