@@ -17,3 +17,5 @@ Parts:
 1. Policy - goal you wanna achieve. Cia
 2. Threat modeling - set of assumptions about adversary 
 3. Mechanism - software/hardware/system  
+
+[Cryptography and network security Willam Stallings ](http://www.engppt.com/2012/10/cryptography-and-network-security.html?m=1)ppt
