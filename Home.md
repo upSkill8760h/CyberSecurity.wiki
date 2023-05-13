@@ -3,9 +3,12 @@ Welcome to my learning space about cybersecurity!
 # Intro to security
 
 Start with cybersecurity [defination](https://www.cisco.com/c/en_au/products/security/what-is-cybersecurity.html):
+
 Cybersecurity is the practice of protecting systems, networks, and programs from digital attacks.
 
-Career Path in Cybersecurity: Defensive/blue team (takes reactive measure/blocking) + Offensive/red team (seeks out the problem or vulnerability).
+Career Path in Cybersecurity: 
+
+Defensive/blue team (takes reactive measure/blocking) + Offensive/red team (seeks out the problem or vulnerability).
 
 IT Security solutions --- > solutions emerges from problem. Problem: how are we protecting computer systems, networks and programs from attacks? 
 
